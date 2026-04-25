@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Dyah Kusuma Wardani</title>
+<meta name="description" content="Halaman kejutan ulang tahun spesial untuk Dyah Kusuma Wardani penuh harapan dan semangat." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#fff5f8; --fg:#5a2940; --primary:#e85a8b; --primary-fg:#fff;
+  --rose:#f08aae; --blush:#ffd9e4; --peach:#ffd6b8; --gold:#f0c75a; --cream:#fbf1d9;
+  --muted:#8a6477;
+  --shadow-soft:0 10px 40px -10px rgba(232,90,139,.35);
+  --shadow-glow:0 0 60px rgba(255,150,180,.55);
+  --shadow-card:0 8px 30px -8px rgba(200,80,120,.3);
+  --gradient-romantic:linear-gradient(135deg,#ffe4ec 0%,#ffc7d9 50%,#ffd9c0 100%);
+  --gradient-hero:linear-gradient(180deg,#fff0f5 0%,#ffd0df 100%);
+  --gradient-gold:linear-gradient(135deg,#f5d36a,#e9a937);
+  --gradient-rose:linear-gradient(135deg,#f59ab8,#e8628f);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'Quicksand',sans-serif;background:var(--bg);color:var(--fg);line-height:1.5;-webkit-font-smoothing:antialiased}
+.script{font-family:'Dancing Script',cursive}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+img{display:block;max-width:100%}
+
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5rem 1rem;background:var(--gradient-hero);overflow:hidden}
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.85);padding:.5rem 1.25rem;border-radius:999px;box-shadow:var(--shadow-soft);backdrop-filter:blur(8px);font-weight:600;font-size:.875rem;letter-spacing:.04em;margin-bottom:1.5rem}
+.badge .ic{display:inline-block;animation:wiggle 1.5s ease-in-out infinite}
+.hero h1{font-family:'Dancing Script',cursive;font-size:clamp(3.5rem,12vw,8rem);color:var(--primary);line-height:1;text-shadow:0 2px 20px rgba(232,90,139,.35)}
+.hero .sub{font-family:'Dancing Script',cursive;font-size:clamp(2rem,6vw,3.25rem);color:rgba(90,41,64,.85);margin-top:.75rem}
+.hero p.lead{max-width:36rem;margin:2rem auto 0;color:rgba(90,41,64,.75);font-size:1.05rem}
+.cta-row{margin-top:2.5rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.75rem;border-radius:999px;font-weight:600;transition:transform .18s ease;box-shadow:var(--shadow-glow)}
+.btn:hover{transform:scale(1.05)}
+.btn:active{transform:scale(.96)}
+.btn-gold{background:var(--gradient-gold);color:var(--fg)}
+.btn-rose{background:var(--gradient-rose);color:var(--primary-fg)}
+.btn-white{background:rgba(255,255,255,.92);color:var(--primary);box-shadow:var(--shadow-soft);backdrop-filter:blur(8px)}
+.float-cake{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);font-size:5rem;animation:float-gentle 4s ease-in-out infinite;filter:drop-shadow(0 6px 12px rgba(0,0,0,.2));pointer-events:none}
+.sparkle{position:absolute;font-size:1.5rem;animation:sparkle 2s ease-in-out infinite;pointer-events:none}
+.s1{left:10%;top:15%;animation-delay:.2s;color:var(--gold)}
+.s2{right:12%;top:20%;animation-delay:1s;color:var(--primary);font-size:2rem}
+.s3{bottom:22%;left:15%;animation-delay:1.5s;color:var(--rose);font-size:1.2rem}
+.s4{right:8%;bottom:28%;font-size:1.6rem;color:var(--primary);animation:float-gentle 4s ease-in-out infinite}
+
+section{padding:4rem 1rem}
+.container{max-width:72rem;margin:0 auto}
+.section-head{text-align:center;margin-bottom:3rem}
+.section-head .eyebrow{font-family:'Dancing Script',cursive;color:var(--primary);font-size:1.85rem}
+.section-head h2{margin-top:.5rem;font-size:clamp(1.85rem,5vw,3rem);font-weight:700}
+.section-head p{margin:1rem auto 0;max-width:36rem;color:var(--muted)}
+
+.wishes-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
+@media(min-width:640px){.wishes-grid{grid-template-columns:1fr 1fr}}
+.wish-card{background:#fff;border-radius:1.25rem;padding:1.5rem;box-shadow:var(--shadow-card);border:1px solid rgba(232,90,139,.12);transition:transform .25s}
+.wish-card:hover{transform:translateY(-4px)}
+.wish-card .emo{font-size:2rem;margin-bottom:.75rem}
+.wish-card h3{font-family:'Dancing Script',cursive;color:var(--primary);font-size:1.75rem;margin-bottom:.5rem}
+.wish-card p{color:rgba(90,41,64,.8);font-size:.97rem;line-height:1.65}
+
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+@media(min-width:640px){.gallery-grid{grid-template-columns:repeat(3,1fr);gap:1.25rem}}
+.tile{position:relative;aspect-ratio:1/1;border-radius:1.25rem;overflow:hidden;background:var(--blush);box-shadow:var(--shadow-card);transition:transform .3s,box-shadow .3s;cursor:pointer}
+.tile:hover{transform:translateY(-4px);box-shadow:var(--shadow-glow)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.08)}
+.tile .num{position:absolute;bottom:.5rem;right:.5rem;background:rgba(255,255,255,.9);color:var(--primary);font-weight:700;font-size:.72rem;padding:.15rem .55rem;border-radius:999px;opacity:0;transition:opacity .2s}
+.tile:hover .num{opacity:1}
+
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:80;padding:1rem;backdrop-filter:blur(4px)}
+.lightbox.open{display:flex;animation:fade .25s ease-out}
+.lightbox img{max-width:min(90vw,40rem);max-height:85vh;border-radius:1.5rem;box-shadow:var(--shadow-glow)}
+.lightbox .close{position:absolute;top:1.25rem;right:1.25rem;width:2.5rem;height:2.5rem;border-radius:999px;background:rgba(255,255,255,.92);color:var(--fg);font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+
+footer{background:var(--gradient-romantic);text-align:center;padding:2.5rem 1rem}
+footer .quote{font-family:'Dancing Script',cursive;color:var(--primary);font-size:2rem}
+footer small{display:block;margin-top:.5rem;color:rgba(90,41,64,.65)}
+
+/* MUSIC PLAYER */
+.music{position:fixed;bottom:1rem;right:1rem;z-index:50;background:#fff;border-radius:999px;padding:.5rem .85rem .5rem .55rem;display:flex;align-items:center;gap:.6rem;box-shadow:var(--shadow-soft);font-size:.85rem;font-weight:600;color:var(--primary);max-width:calc(100vw - 2rem)}
+.music .pp{width:2.2rem;height:2.2rem;flex:none;border-radius:999px;background:var(--gradient-rose);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1rem;box-shadow:0 4px 12px rgba(232,90,139,.4)}
+.music .pp:active{transform:scale(.92)}
+.music .label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px}
+.music .vol-wrap{display:flex;align-items:center;gap:.35rem;padding-left:.4rem;border-left:1px solid #f3d6e0}
+.music .vol-icon{font-size:.95rem;color:var(--muted)}
+.music input[type=range]{-webkit-appearance:none;appearance:none;width:80px;height:4px;background:#ffd6e3;border-radius:999px;outline:none}
+.music input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--primary);cursor:pointer;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.music input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--primary);cursor:pointer;border:2px solid #fff}
+@media(max-width:380px){.music .label{display:none}.music input[type=range]{width:60px}}
+
+.float-layer{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.balloon{position:absolute;bottom:-100px;width:36px;height:46px;border-radius:50%;animation:float-up linear infinite;opacity:.85}
+.balloon:before{content:"";position:absolute;bottom:-12px;left:50%;width:2px;height:18px;background:rgba(0,0,0,.25);transform:translateX(-50%)}
+.confetti{position:absolute;top:-10vh;width:8px;height:14px;animation:confetti-fall linear infinite;border-radius:2px}
+
+.dialog{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:90;padding:1rem;backdrop-filter:blur(4px)}
+.dialog.open{display:flex;animation:fade .25s ease-out}
+.dialog-inner{background:#fff;border-radius:1.5rem;padding:1.5rem;max-width:32rem;width:100%;text-align:center;position:relative;box-shadow:var(--shadow-glow);max-height:92vh;overflow:auto}
+.dialog-inner h3{font-family:'Dancing Script',cursive;color:var(--primary);font-size:2rem;margin-bottom:.25rem}
+.dialog-inner p.hint{color:var(--muted);font-size:.9rem;margin-bottom:1rem}
+.dialog .x{position:absolute;top:.75rem;right:.75rem;width:2rem;height:2rem;border-radius:999px;background:#f3e6ed;color:var(--fg);font-size:1.1rem;display:flex;align-items:center;justify-content:center}
+.cake-stage{position:relative;height:240px;margin:1rem auto;background:linear-gradient(180deg,transparent 50%,#fff5f8 50%);border-radius:1rem}
+.candles{position:absolute;left:50%;bottom:108px;transform:translateX(-50%);display:flex;gap:14px}
+.candle{position:relative;width:14px;height:60px;background:linear-gradient(180deg,#f8b4c8,#e85a8b);border-radius:3px;cursor:pointer}
+.candle:before{content:"";position:absolute;top:-3px;left:0;right:0;height:3px;background:rgba(0,0,0,.15);border-radius:3px}
+.flame{position:absolute;left:50%;top:-22px;width:14px;height:22px;background:radial-gradient(circle at 50% 70%,#fff7c0 0%,#ffd24a 40%,#ff7a1a 80%,transparent 100%);border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;transform:translate(-50%,0);transform-origin:center bottom;animation:flame-flicker .18s ease-in-out infinite;display:none;filter:drop-shadow(0 0 8px rgba(255,170,40,.85))}
+.flame.on{display:block}
+.cake-body{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:230px}
+.cake-tier{height:48px;background:linear-gradient(180deg,#fff0f5,#ffc7da);border-radius:14px;border-top:8px solid #ff90b3;position:relative;box-shadow:0 4px 14px rgba(232,90,139,.3)}
+.cake-tier.top{width:160px;margin:0 auto}
+.cake-tier.bot{width:230px;margin-top:-6px}
+.cake-plate{height:14px;background:#e8c8d4;border-radius:50%;width:250px;margin:-4px auto 0;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.cake-actions{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cake-actions button{padding:.6rem 1.1rem;border-radius:999px;font-weight:600;font-size:.88rem}
+.btn-light{border:1px solid #ffc8db;color:var(--primary);background:#fff}
+.smoke{position:absolute;left:50%;top:-22px;width:8px;height:8px;background:rgba(220,220,220,.7);border-radius:50%;animation:smoke-rise 1.6s ease-out forwards;pointer-events:none}
+.wish-msg{margin-top:1rem;padding:1rem;background:var(--gradient-romantic);border-radius:1rem;color:var(--fg);font-family:'Dancing Script',cursive;font-size:1.5rem;display:none}
+.wish-msg.show{display:block;animation:fade .4s ease-out}
+
+@keyframes float-up{0%{transform:translateY(0) translateX(0) rotate(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-120vh) translateX(var(--drift,30px)) rotate(15deg);opacity:0}}
+@keyframes float-gentle{0%,100%{transform:translateX(-50%) translateY(0) rotate(-2deg)}50%{transform:translateX(-50%) translateY(-12px) rotate(2deg)}}
+@keyframes sparkle{0%,100%{transform:scale(0) rotate(0);opacity:0}50%{transform:scale(1) rotate(180deg);opacity:1}}
+@keyframes wiggle{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes confetti-fall{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(120vh) rotate(720deg);opacity:.6}}
+@keyframes flame-flicker{0%,100%{transform:translate(-50%,0) scale(1,1);opacity:1}25%{transform:translate(-50%,-1px) scale(.95,1.05);opacity:.95}50%{transform:translate(-50%,1px) scale(1.05,.95);opacity:1}75%{transform:translate(-50%,-1px) scale(.97,1.03);opacity:.9}}
+@keyframes smoke-rise{0%{transform:translate(-50%,0) scale(.6);opacity:.8}100%{transform:translate(calc(-50% + 12px),-70px) scale(1.6);opacity:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes fade-up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fade-up .8s ease-out both}
+</style>
+</head>
+<body>
+
+<div class="float-layer" id="balloons-layer"></div>
+<div class="float-layer" id="confetti-layer"></div>
+
+<section class="hero">
+  <span class="sparkle s1">✨</span>
+  <span class="sparkle s2">✨</span>
+  <span class="sparkle s3">✨</span>
+  <span class="sparkle s4">💖</span>
+  <div class="fade-up" style="position:relative;z-index:2;max-width:48rem">
+    <div class="badge"><span class="ic">🎂</span><span>Hari Spesial Tiba!</span></div>
+    <h1>Selamat<br/>Ulang Tahun</h1>
+    <p class="sub">~ Dyah Kusuma Wardani ~</p>
+    <p class="lead">Hari ini adalah awal dari babak baru yang penuh harapan. Percayalah, setiap langkahmu sedang menuju ke tempat-tempat indah yang belum kamu bayangkan. Teruslah bersinar, dunia membutuhkan cahayamu. ✨</p>
+    <div class="cta-row">
+      <button class="btn btn-gold" onclick="openCake()">🕯️ Nyalakan Lilin</button>
+      <a class="btn btn-rose" href="#ucapan">💪 Pesan Semangat</a>
+      <a class="btn btn-white" href="#galeri">📸 Lihat Momen</a>
+    </div>
+  </div>
+  <div class="float-cake">🎂</div>
+</section>
+
+<section id="ucapan" style="background:var(--gradient-romantic)">
+  <div class="container">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Untukmu</p>
+      <h2>Pesan Penuh Harapan</h2>
+      <p>Empat pengingat lembut di hari spesialmu — semoga semuanya membantumu melangkah lebih percaya diri.</p>
+    </div>
+    <div class="wishes-grid">
+      <div class="wish-card fade-up"><div class="emo">🌱</div><h3>Tumbuh di Waktumu</h3><p>Semoga setiap langkah kamu ke depan selalu dipenuhi hal baik, dan setiap lelahmu terbayar dengan kebahagiaan yang kamu pantas dapatkan.</p></div>
+      <div class="wish-card fade-up"><div class="emo">⭐</div><h3>Mimpi yang Berani</h3><p>Di umur yang baru ini, semoga kamu semakin kuat ngejar mimpi, dan jangan lupa… aku selalu ada di samping kamu, jadi kamu nggak sendirian.</p></div>
+      <div class="wish-card fade-up"><div class="emo">🌈</div><h3>Setelah Hujan</h3><p>Semoga semua harapan kecil yang kamu simpan diam-diam, satu per satu jadi nyata tanpa harus kamu paksa.</p></div>
+      <div class="wish-card fade-up"><div class="emo">🔥</div><h3>Terus Menyala</h3><p>Cahayamu memberi semangat orang lain. Jaga apinya — jangan pernah merasa kecil, karena kamu lebih berharga dari yang kamu tahu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="container">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Momen Pilihan</p>
+      <h2>Bukti Kamu Bisa ✨</h2>
+      <p>Di setiap momen ini adalah pengingat: kamu sudah melewati banyak hal, dan kamu akan terus berkembang lebih jauh lagi.</p>
+    </div>
+    <div class="gallery-grid" id="gallery"></div>
+  </div>
+</section>
+
+<footer>
+  <p class="quote">Teruslah bersinar 🌻</p>
+  <small>Hal-hal indah sedang dalam perjalanan menuju dirimu, Sayang.</small>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="Foto besar" />
+</div>
+
+<div class="dialog" id="cake-dialog">
+  <div class="dialog-inner" onclick="event.stopPropagation()">
+    <button class="x" onclick="closeCake()">✕</button>
+    <h3>Buat Permohonanmu 🌟</h3>
+    <p class="hint">Ketuk lilin untuk menyalakan, lalu tiup semua untuk membuat permohonan.</p>
+    <div class="cake-stage">
+      <div class="candles" id="candles"></div>
+      <div class="cake-body">
+        <div class="cake-tier top"></div>
+        <div class="cake-tier bot"></div>
+      </div>
+      <div class="cake-plate"></div>
+    </div>
+    <div class="cake-actions">
+      <button class="btn-light" onclick="lightAll()">🔥 Nyalakan Semua</button>
+      <button class="btn-light" onclick="blowAll()">💨 Tiup Semua</button>
+    </div>
+    <div class="wish-msg" id="wish-msg">Selamat ulang tahun, Sayang! Semoga semua harapanmu terwujud 💖</div>
+  </div>
+</div>
+
+<!-- MUSIC PLAYER -->
+<div class="music" role="region" aria-label="Pemutar musik">
+  <button class="pp" id="play-btn" onclick="toggleMusic()" aria-label="Putar/jeda musik">▶</button>
+  <span class="label" id="music-label">Happy Birthday</span>
+  <div class="vol-wrap">
+    <span class="vol-icon" id="vol-icon">🔊</span>
+    <input type="range" id="vol" min="0" max="100" value="60" aria-label="Volume" />
+  </div>
+</div>
+<audio id="bg-audio" loop preload="auto" src="audio/happy-birthday.ogg"></audio>
+
+
+<script>
+const PHOTOS = ["photos/1.jpg","photos/2.jpg","photos/3.jpg","photos/4.jpg","photos/5.jpg","photos/6.jpg"];
+
+const gallery = document.getElementById('gallery');
+PHOTOS.forEach((src, i) => {
+  const el = document.createElement('button');
+  el.className = 'tile';
+  el.onclick = () => openLightbox(i);
+  el.innerHTML = `<img src="${src}" alt="Kenangan ${i+1}" loading="lazy" /><span class="num">#${i+1}</span>`;
+  gallery.appendChild(el);
+});
+
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightbox-img');
+function openLightbox(i){ lbImg.src = PHOTOS[i]; lb.classList.add('open'); }
+function closeLightbox(){ lb.classList.remove('open'); }
+
+const colors = ['#f59ab8','#f0c75a','#ffb085','#e85a8b','#f8b4c8','#ffd6b8'];
+const bLayer = document.getElementById('balloons-layer');
+for(let i=0;i<14;i++){
+  const b = document.createElement('div');
+  b.className='balloon';
+  b.style.left = Math.random()*100+'%';
+  b.style.background = colors[i%colors.length];
+  b.style.animationDuration = (10+Math.random()*8)+'s';
+  b.style.animationDelay = (Math.random()*8)+'s';
+  b.style.setProperty('--drift',(Math.random()*100-50)+'px');
+  bLayer.appendChild(b);
+}
+const cLayer = document.getElementById('confetti-layer');
+for(let i=0;i<70;i++){
+  const c = document.createElement('div');
+  c.className='confetti';
+  c.style.left = Math.random()*100+'%';
+  c.style.background = colors[i%colors.length];
+  c.style.animationDuration = (4+Math.random()*5)+'s';
+  c.style.animationDelay = (Math.random()*6)+'s';
+  c.style.transform = `rotate(${Math.random()*360}deg)`;
+  cLayer.appendChild(c);
+}
+
+const candlesEl = document.getElementById('candles');
+const N = 5;
+const candleStates = Array(N).fill(false);
+for(let i=0;i<N;i++){
+  const c = document.createElement('div');
+  c.className='candle';
+  c.innerHTML = `<div class="flame" data-i="${i}"></div>`;
+  c.onclick = () => toggleCandle(i);
+  candlesEl.appendChild(c);
+}
+let wishWasLit = false;
+function refresh(){
+  document.querySelectorAll('.flame').forEach((f,i) => f.classList.toggle('on', candleStates[i]));
+  const allOff = candleStates.every(s => !s);
+  const anyOn = candleStates.some(s => s);
+  const wishMsg = document.getElementById('wish-msg');
+  if(allOff && wishWasLit){ wishMsg.classList.add('show'); }
+  if(anyOn){ wishMsg.classList.remove('show'); }
+}
+function toggleCandle(i){
+  if(candleStates[i]){ blowCandle(i); } else { candleStates[i]=true; wishWasLit = true; refresh(); }
+}
+function blowCandle(i){
+  if(!candleStates[i]) return;
+  candleStates[i]=false;
+  const candle = candlesEl.children[i];
+  const s = document.createElement('div');
+  s.className='smoke';
+  candle.appendChild(s);
+  setTimeout(()=>s.remove(),1600);
+  refresh();
+}
+function lightAll(){ for(let i=0;i<N;i++){ candleStates[i]=true; } wishWasLit=true; refresh(); }
+function blowAll(){ for(let i=0;i<N;i++){ blowCandle(i); } }
+function openCake(){ document.getElementById('cake-dialog').classList.add('open'); }
+function closeCake(){ document.getElementById('cake-dialog').classList.remove('open'); }
+document.getElementById('cake-dialog').addEventListener('click', closeCake);
+
+// MUSIC
+const audio = document.getElementById('bg-audio');
+const playBtn = document.getElementById('play-btn');
+const vol = document.getElementById('vol');
+const volIcon = document.getElementById('vol-icon');
+audio.volume = 0.6;
+
+function updateBtn(){ playBtn.textContent = audio.paused ? '▶' : '❚❚'; }
+function updateVolIcon(){
+  const v = audio.muted ? 0 : audio.volume;
+  volIcon.textContent = v === 0 ? '🔇' : v < 0.5 ? '🔉' : '🔊';
+}
+function toggleMusic(){
+  if(audio.paused){ audio.play().catch(err => console.warn('play blocked', err)); }
+  else { audio.pause(); }
+}
+audio.addEventListener('play', updateBtn);
+audio.addEventListener('pause', updateBtn);
+vol.addEventListener('input', e => {
+  const v = parseInt(e.target.value,10)/100;
+  audio.volume = v;
+  audio.muted = v === 0;
+  updateVolIcon();
+});
+volIcon.addEventListener('click', () => {
+  audio.muted = !audio.muted;
+  updateVolIcon();
+});
+updateBtn(); updateVolIcon();
+
+// Auto-play on first user interaction (browsers block autoplay with sound)
+let autoStarted = false;
+function tryAutoStart(){
+  if(autoStarted) return;
+  autoStarted = true;
+  audio.play().catch(()=>{ autoStarted = false; });
+}
+['click','touchstart','keydown'].forEach(ev => {
+  window.addEventListener(ev, tryAutoStart, { once:true, passive:true });
+});
+
+document.addEventListener('keydown', e => {
+  if(e.key==='Escape'){ closeLightbox(); closeCake(); }
+  if(e.key===' ' && e.target===document.body){ e.preventDefault(); toggleMusic(); }
+});
+</script>
+</body>
+</html>
